@@ -31,14 +31,3 @@ Chaque groupe de TP avait pour mission de concevoir et développer une propositi
 * **Back-end :** PHP *(préciser la version si connue, ex. PHP 8)*
 * **Base de données :** MySQL / MariaDB *(supprimer cette ligne s'il n'y avait pas de BDD)*
 * **Outils :** Git / GitHub (versioning des livrables), serveur local (WAMP / XAMPP / Laragon)
-
----
-
-## 🗂️ Architecture & Gestion des versions
-
-Ce dépôt conserve l'historique des différentes versions livrées durant le semestre :
-
-```text
-├── v1-maquette-statique/   # Structure HTML/CSS initiale et charte graphique
-├── v2-integration-php/     # Dynamisation des pages et traitement des formulaires
-└── v3-version-finale/      # Version complète avec gestion des données et correctifs UI
